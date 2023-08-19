@@ -32,11 +32,11 @@ But online, we are missing a lot of physical cues, etc., on who can talk and whe
 
 Here is what I came up with to address this "online" factor: 
 1. GM turns over the drama card signaling the start of the round. Effects are played, initiative is announced (by side), and approved actions are noted.
-> a. NOTE: It has been suggested that for each conflict, a new "player leader" is announced by the GM. This person will be the one keeping players on track as described below, and calling on players when needed to give their input. This will free the GM up to do GM-things instead. :)
+> > a. NOTE: It has been suggested that for each conflict, a new "player leader" is announced by the GM. This person will be the one keeping players on track as described below, and calling on players when needed to give their input. This will free the GM up to do GM-things instead. :)
 
-> b. And I LIKE that idea. :) So when players start to learn the basics of action-flow this will be the standard. A new player leader can be chosen each conflict…or the that night's session.
+> > b. And I LIKE that idea. :) So when players start to learn the basics of action-flow this will be the standard. A new player leader can be chosen each conflict…or the that night's session.
 
-> c. As a reward for taking the roll, the GM can offer a Possibility to the player's character.
+> > c. As a reward for taking the roll, the GM can offer a Possibility to the player's character.
 
 2. Players look over the card and look over the field of action. If villain's turn, Players are looking at what they might be able to interrupt them with, or determine if an "active defense" is in order (i.e. if Villains are UP) and otherwise wait and see what the bad guys do....working out ideas for what needs to be done on the Heroes turn. As GM, I will be busy rolling dice and sorting out results in the narrative.
 
